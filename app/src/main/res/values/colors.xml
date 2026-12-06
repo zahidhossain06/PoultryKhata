@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pk_green">#1F6F43</color>
+    <color name="pk_green_dark">#174F31</color>
+    <color name="pk_green_soft">#E7F2EC</color>
+    <color name="pk_ink">#111827</color>
+    <color name="pk_muted">#4B5563</color>
+    <color name="pk_bg">#F9FAFB</color>
+    <color name="pk_danger">#B91C1C</color>
+</resources>
